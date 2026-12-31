@@ -28,7 +28,6 @@ Each clip is a single episode; see the tables below for averages.
 
 | Reward | Aim | Speed | Crash | Lane change | Speed change |
 |---|---|---|---|---|---|
-| default | HighwayEnv reward | - | - | - | - |
 | A | efficiency | 1.0 | 1.0 | 0 | 0 |
 | B | safety | 0.3 | 5.0 | 0.1 | 0.05 |
 | C | balanced | 0.6 | 2.0 | 0.05 | 0.02 |
