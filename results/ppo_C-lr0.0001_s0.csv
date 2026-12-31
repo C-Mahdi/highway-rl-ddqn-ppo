@@ -1,0 +1,2 @@
+model,density,crash,completed,speed,distance,steps,lane_changes,near_miss_rate,inference_ms
+ppo_C-lr0.0001_s0,1.0,1.0,0.0,28.274936299693884,276.995209216575,9.533333333333333,0.0,0.33139009139009146,0.6871818188517648

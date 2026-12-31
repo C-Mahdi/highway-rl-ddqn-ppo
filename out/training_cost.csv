@@ -1,0 +1,9 @@
+algo,reward,minutes,steps
+ddqn,A,88.757,100000.0
+ddqn,B,88.052,100000.0
+ddqn,C,86.408,100000.0
+ddqn,default,91.624,100000.0
+ppo,A,83.819,100000.0
+ppo,B,83.261,100000.0
+ppo,C,99.758,100000.0
+ppo,default,82.195,100000.0
